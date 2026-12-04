@@ -1,0 +1,6 @@
+{
+  "name": "惊鸿志 · 世界观与人物索引",
+  "description": "《惊鸿》三界世界观总览、修为阶梯、祁氏五峰架构与全人物交互式索引图谱。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
